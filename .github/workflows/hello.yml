@@ -1,0 +1,11 @@
+name: First GitHub Action
+
+on: [push]
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print greeting
+        run: echo "Hello from Datacom GitHub Actions!"
